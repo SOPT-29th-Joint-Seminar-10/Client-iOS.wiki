@@ -43,7 +43,6 @@
 
 ## **MARK 주석**
 ```
-()
 // MARK: - Properties
 
 // MARK: - @IBOutlet Properties
