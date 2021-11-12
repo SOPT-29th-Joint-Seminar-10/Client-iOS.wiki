@@ -315,7 +315,7 @@ import URLNavigator
 
 ## 📌 MARK 주석
 
-```
+```swift
 // MARK: - Properties
 
 // MARK: - @IBOutlet Properties
@@ -326,6 +326,10 @@ import URLNavigator
 
 // MARK: - Extensions
 > setUI, registerXib, assignDelegate 등
+
+// MARK: - Custom Method
+
+// MARK: - @objc Function
 
 // MARK: - Network
 > 네트워크 목적을 가진 함수들
