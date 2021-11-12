@@ -237,28 +237,6 @@ import URLNavigator
 
 ```
 
-# ➡️ 빈 배열과 빈 딕셔너리
-
-빈 배열과 빈 딕셔너리의 경우 Type Annotation을 사용한다.
-
-- 참고 :
-
-[Swift - 타입 추론과 타입 어노테이션](https://vincentgeranium.github.io/swift/2019/03/12/Swift-Study-5.html)
-
-**좋은 예:**
-
-```swift
-var names: [String] = []
-var lookup: [String: Int] = [:]
-```
-
-**나쁜 예:**
-
-```swift
-var names = [String]()
-var lookup = [String: Int]()
-```
-
 # ➡️ **클로저**
 
 - 파라미터와 리턴 타입이 없는 Closure 정의시에는 `() -> Void`를 사용합니다.
@@ -397,6 +375,22 @@ summary
 [[Swift] Xcode 퀵헬프 및 마크업 문법](https://charmintern.tistory.com/41)
 
 # ➡️ 프로그래밍 권장사항
+
+### Type Annotation 사용
+
+**좋은 예:**
+
+```swift
+let name: String = "철수"
+let height: Float = "10.0"
+```
+
+**나쁜 예:**
+
+```swift
+let name = "철수"
+let height = "10.0"
+```
 
 ### **UICollectionViewDelegate, UICollectionViewDatsource 등 시스템 프로토콜**
 
