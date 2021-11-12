@@ -37,8 +37,7 @@
 
 ### **애니메이션**
 ```swift
-- 동사원형 + 목적어 + WithAnimation
-- showButtonsWithAnimation
+- 동사원형 + 목적어 + WithAnimation ex)showButtonsWithAnimation
 ```
 
 ## **MARK 주석**
