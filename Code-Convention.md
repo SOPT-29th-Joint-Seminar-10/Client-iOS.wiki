@@ -1,5 +1,5 @@
 # Code Convention
-[StyleShare - swift style guide](https://github.com/StyleShare/swift-style-guide)
+[StyleShare - swift style guide](https://github.com/StyleShare/swift-style-guide) 을 기본으로 따라간다.
 
 > 아래는 StyleShare 에서 변경 혹은 추가해서 적용할 convention 이다.
 
