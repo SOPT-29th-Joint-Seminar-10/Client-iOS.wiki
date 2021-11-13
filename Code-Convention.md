@@ -102,8 +102,7 @@ protocol UserCellDelegate {
 
 - 설정 메서드는 `set~` 으로 시작. ex) setUI, setData, setList
 
-사용ㄱ?
-
+https://github.com/SOPT-29th-Joint-Seminar-10/Client-iOS/wiki/_new
 # ➡️ 파일명(약어사용)
 
 - ViewController → `VC`
